@@ -4,13 +4,13 @@
   --ink:#0B0907;--ink2:#14100C;--ink3:#1C1610;
   --gold:#C9A96E;--gold2:#E6CF9F;--gold3:#F4E7C8;--goldd:#9C7F4A;
   --ivory:#F7F1E6;--ivory2:#EFE6D4;
-  --text:#2A2119;--mute:#7A6C5A;
+  --text:#2A2119;--mute:#5E5142;
   --line:rgba(201,169,110,.28);
   --serif:'Cormorant Garamond',Georgia,serif;
   --sans:'Jost',system-ui,sans-serif;
 }
 html{scroll-behavior:smooth}
-body{background:var(--ink);color:var(--ivory);font-family:var(--sans);font-weight:300;line-height:1.75;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body{background:var(--ink);color:var(--ivory);font-family:var(--sans);font-weight:400;line-height:1.75;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 a{color:inherit}
 body.ar{font-family:'Tajawal',sans-serif;font-weight:400}
