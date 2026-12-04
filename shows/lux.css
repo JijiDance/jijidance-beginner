@@ -240,6 +240,8 @@ body.ar .footer h4{letter-spacing:0}
   .band{padding:7rem 16px}
   .final{padding:7rem 16px}
   .ar-band{padding:3.5rem 16px}
+  .ar-band p span{display:block;padding:0}
+  .ar-band p span+span::before{display:block;margin:.35rem auto .2rem;line-height:1}
   .occ-grid{grid-template-columns:1fr;gap:1rem}
   .occ{aspect-ratio:5/4}
   .occ-grid>.occ:last-child:nth-child(odd){width:auto;justify-self:stretch}
