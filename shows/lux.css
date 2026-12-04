@@ -111,6 +111,7 @@ body.ar .sig{font-family:'Amiri',serif;font-style:normal}
 .occ::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(11,9,7,.96) 0%,rgba(11,9,7,.6) 48%,rgba(11,9,7,.08) 100%)}
 .occ:hover img{transform:scale(1.07)}
 .occ-body{padding:2rem 1.8rem}
+.occ-grid>.occ:last-child:nth-child(3n+1){grid-column:2} /* occ-solo */
 .occ .label{font-size:.62rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
 .occ h3{font-family:var(--serif);font-weight:400;font-size:1.75rem;line-height:1.15;margin:.5rem 0 .6rem;color:var(--ivory)}
 .occ p{font-size:.88rem;color:rgba(247,241,230,.66);line-height:1.6}
@@ -224,6 +225,8 @@ body.ar .footer h4{letter-spacing:0}
   .artist,.loc{grid-template-columns:1fr;gap:3.5rem}
   .artist .arch-frame{max-width:360px}
   .occ-grid{grid-template-columns:1fr 1fr}
+  .occ-grid>.occ:last-child:nth-child(3n+1){grid-column:auto}
+  .occ-grid>.occ:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - .7rem)}
   .steps{grid-template-columns:1fr 1fr}
   .step:nth-child(2){border-inline-end:none}
   .step{border-bottom:1px solid var(--line)}
@@ -239,6 +242,7 @@ body.ar .footer h4{letter-spacing:0}
   .ar-band{padding:3.5rem 16px}
   .occ-grid{grid-template-columns:1fr;gap:1rem}
   .occ{aspect-ratio:5/4}
+  .occ-grid>.occ:last-child:nth-child(odd){width:auto;justify-self:stretch}
   .steps{grid-template-columns:1fr}
   .step{border-inline-end:none}
   .venues{grid-template-columns:1fr}
