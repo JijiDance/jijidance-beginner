@@ -273,6 +273,21 @@ body.ar .open-promo{letter-spacing:normal}
 .cal-dots{display:flex;flex-wrap:wrap;justify-content:center;gap:3px}
 @media(max-width:768px){.cal-dots .cal-dot{width:6px;height:6px}.cal-dots{gap:2px}}
 @media(min-width:769px) and (max-width:1000px){.level-grid{grid-template-columns:repeat(2,1fr)}}
+
+/* OTHER LEVELS / EDITIONS */
+.other-box{margin-top:3rem;border:2px dashed rgba(138,23,168,.25);border-radius:24px;padding:2rem}
+.other-box h3{font-size:1.6rem;color:var(--text);margin-bottom:.4rem}
+.other-sub{color:var(--mid);font-size:.92rem;margin-bottom:1.5rem}
+.other-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.other-item{background:var(--bg);border-radius:16px;padding:1.3rem 1.4rem;display:flex;flex-direction:column;text-decoration:none;color:inherit;border:1px solid transparent;transition:all .2s}
+.other-item:hover{border-color:rgba(138,23,168,.3);transform:translateY(-2px)}
+.other-tag{align-self:flex-start;font-size:.62rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mid);background:rgba(94,35,80,.08);padding:.25rem .7rem;border-radius:20px;margin-bottom:.6rem}
+body.ar .other-tag{letter-spacing:normal;text-transform:none}
+.other-item h4{font-family:'Fraunces',serif;font-weight:800;font-size:1.15rem;color:var(--text);margin-bottom:.3rem}
+body.ar .other-item h4{font-family:'Tajawal',sans-serif}
+.other-item p{font-size:.86rem;color:var(--mid);line-height:1.55;flex-grow:1;margin-bottom:.8rem}
+.other-link{font-size:.82rem;font-weight:600;color:var(--v1)}
+@media(max-width:768px){.other-grid{grid-template-columns:1fr}.other-box{padding:1.5rem 1.2rem}}
 </style>
 </head>
 <body>
@@ -402,6 +417,25 @@ body.ar .open-promo{letter-spacing:normal}
         <a href="https://wa.me/971567750994?text=Hi%20Jiji%2C%20I%27d%20like%20to%20book%20the%20Open%20Level%20class%20on%20Saturday%20at%202%20PM." class="open-wa" target="_blank" rel="noopener" data-i18n="openWa">Paying cash? Book on WhatsApp</a>
       </div>
     </div>
+
+    <div class="other-box" id="other-levels">
+      <h3 data-i18n="otherH3">Looking for another level or edition?</h3>
+      <p class="other-sub" data-i18n="otherSub">These aren't running this edition, but you can message us to be the first to know about new dates.</p>
+      <div class="other-grid">
+        <a href="https://wa.me/971567750994?text=Hi%20Jiji%2C%20I%27m%20interested%20in%20the%20Intermediate%202%20course." class="other-item" target="_blank" rel="noopener">
+          <span class="other-tag" data-i18n="otherSoon">Coming soon</span>
+          <h4 data-i18n="int2Title">Intermediate 2</h4>
+          <p data-i18n="int2Desc">For ladies who have completed Intermediate. New dates coming soon.</p>
+          <span class="other-link" data-i18n="otherAsk">Ask on WhatsApp →</span>
+        </a>
+        <a href="https://wa.me/971567750994?text=Hi%20Jiji%2C%20I%27d%20like%20to%20know%20the%20dates%20of%20the%20next%20edition." class="other-item" target="_blank" rel="noopener">
+          <span class="other-tag" data-i18n="otherNextTag">Next edition</span>
+          <h4 data-i18n="otherNextTitle">Missed the start?</h4>
+          <p data-i18n="otherNextDesc">Ask us about the next dates for your level and save your spot early.</p>
+          <span class="other-link" data-i18n="otherAsk">Ask on WhatsApp →</span>
+        </a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -519,6 +553,15 @@ const dict = {
   openPriceAlt:{en:"AED 105 per class by card",ar:"105 درهم للحصة بالبطاقة"},
   openPayBtn:{en:"Pay by Card →",ar:"ادفعي بالبطاقة ←"},
   openWa:{en:"Paying cash? Book on WhatsApp",ar:"ستدفعين نقدًا؟ احجزي عبر واتساب"},
+  otherH3:{en:"Looking for another level or edition?",ar:"تبحثين عن مستوى أو دورة أخرى؟"},
+  otherSub:{en:"These aren't running this edition, but you can message us to be the first to know about new dates.",ar:"هذه غير متاحة في هذه الدورة، لكن يمكنكِ مراسلتنا لتكوني أول من يعرف بالمواعيد الجديدة."},
+  otherSoon:{en:"Coming soon",ar:"قريبًا"},
+  int2Title:{en:"Intermediate 2",ar:"متوسط 2"},
+  int2Desc:{en:"For ladies who have completed Intermediate. New dates coming soon.",ar:"للسيدات اللواتي أنهين المستوى المتوسط. مواعيد جديدة قريبًا."},
+  otherNextTag:{en:"Next edition",ar:"الدورة القادمة"},
+  otherNextTitle:{en:"Missed the start?",ar:"فاتتكِ البداية؟"},
+  otherNextDesc:{en:"Ask us about the next dates for your level and save your spot early.",ar:"اسألينا عن المواعيد القادمة لمستواكِ واحجزي مكانكِ مبكرًا."},
+  otherAsk:{en:"Ask on WhatsApp →",ar:"اسألي عبر واتساب ←"},
   legendOpenTime:{en:"Saturdays · 2:00 PM · Dec 5 - Dec 26",ar:"السبت · 2:00 ظهرًا · 5 - 26 ديسمبر"},
   level5Btn:{en:"Register Now →",ar:"سجّلي الآن ←"},
   calTag:{en:"Calendar",ar:"التقويم"},
