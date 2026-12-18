@@ -309,6 +309,8 @@ body.en .cta-final h2 em{font-style:italic}
 .cta-foot{color:var(--mid);font-weight:700;margin-top:1.8rem;position:relative;z-index:1}
 .footer-mini{background:var(--night);padding:1.6rem 6vw;text-align:center}
 .footer-mini span{color:rgba(255,255,255,.55);font-size:.78rem}
+.footer-mini .footer-shows{display:block;margin-bottom:.55rem;color:rgba(255,255,255,.85);font-size:.8rem;font-weight:600;letter-spacing:.04em;text-decoration:none}
+.footer-mini .footer-shows:hover{color:#fff;text-decoration:underline}
 
 /* sticky mobile CTA */
 .sticky-cta{display:none}
@@ -600,12 +602,13 @@ body.en .cta-final h2 em{font-style:italic}
   <p class="cta-foot" data-i18n="ctaFoot">🥳 أتمنى رؤيتك ترقصين قريبًا!</p>
 </section>
 
-<div class="footer-mini"><span>© 2026 Jiji Bellydance School · jijidance.com/app</span></div>
+<div class="footer-mini"><a href="/shows/" class="footer-shows" data-i18n="footerShows">Private Events &amp; Shows</a><span>© 2026 Jiji Bellydance School · jijidance.com/app</span></div>
 
 <div class="sticky-cta" id="stickyCta"><a id="stickyLink" href="https://apps.apple.com/app/jiji-bellydance-school/id6774510794" class="btn btn-main" target="_blank" rel="noopener"><svg class="apple"><use href="#apple"/></svg><span data-i18n="stickyBtn">حمّلي التطبيق · ٤٩$</span></a></div>
 
 <script>
 const dict = {
+  footerShows:{en:"Private Events &amp; Shows",ar:"الحفلات والمناسبات الخاصة"},
   heroTag:{ar:"📱 متوفر الآن على آيفون وأندرويد",en:"📱 Now on iPhone & Android"},
   heroH1:{ar:'تعلّمي الرقص الشرقي<span class="t">من بيتك، بخصوصية تامة</span>',en:'Learn bellydance<span class="t">from home, 100% private</span>'},
   heroBody:{ar:"تطبيق جيجي لتعليم الرقص الشرقي - دروس فيديو خطوة بخطوة، من مدرّبة عالمية عاشت وعلّمت في العالم العربي لأكثر من ١٣ عامًا.",en:"The Jiji Bellydance app - step-by-step video lessons from an international instructor who has lived and taught across the Arab world for 13+ years."},

@@ -188,6 +188,8 @@ body.ar .cta-final h2{font-family:'Tajawal',sans-serif;font-weight:800}
 
 .footer-mini{background:#1E0620;padding:1.6rem 6vw;text-align:center}
 .footer-mini span{color:rgba(255,255,255,.5);font-size:.72rem}
+.footer-mini .footer-shows{display:block;margin-bottom:.55rem;color:rgba(255,255,255,.85);font-size:.8rem;font-weight:600;letter-spacing:.04em;text-decoration:none}
+.footer-mini .footer-shows:hover{color:#fff;text-decoration:underline}
 
 @media(max-width:768px){
   .hero-inner{grid-template-columns:1fr;gap:2.5rem;padding-top:1rem}
@@ -367,10 +369,11 @@ body.ar .home-link{font-family:'Tajawal',sans-serif}
   <p class="cta-foot" data-i18n="ctaFoot">🥳 Hope to see you dancing with us soon!</p>
 </section>
 
-<div class="footer-mini"><span>© 2026 Jiji Bellydance · jijidance.com/beginner-intensive</span></div>
+<div class="footer-mini"><a href="/shows/" class="footer-shows" data-i18n="footerShows">Private Events &amp; Shows</a><span>© 2026 Jiji Bellydance · jijidance.com/beginner-intensive</span></div>
 
 <script>
 const dict = {
+  footerShows:{en:"Private Events &amp; Shows",ar:"الحفلات والمناسبات الخاصة"},
   homeLink:{en:"← Schedule",ar:"→ جدول الحصص"},
   heroTag:{en:"Abu Dhabi &bull; Ladies Only &bull; October 2026",ar:"أبوظبي &bull; دروس نسائية فقط &bull; أكتوبر 2026"},
   heroH1:{en:'BELLYDANCE<br><span class="t">IN 1 MONTH</span>',ar:'الرقص الشرقي<br><span class="t">في شهر واحد</span>'},

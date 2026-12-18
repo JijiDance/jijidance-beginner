@@ -54,6 +54,9 @@ body.ar .nav-links a,body.ar .nav-cta,body.ar .btn,body.ar .section-eyebrow,body
 .nav.scrolled .nav-links a{color:var(--mid)}
 .nav-links a:hover{color:var(--o1)}
 .nav-cta{background:linear-gradient(135deg,var(--o1),var(--v1));color:#fff;padding:.65rem 1.5rem;border-radius:40px;text-decoration:none;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase}
+.nav-links a,.nav-logo,.nav-cta{white-space:nowrap}
+@media(max-width:1180px){.nav-links{gap:1.2rem}.nav-links a{font-size:.68rem;letter-spacing:.06em}.nav-right{gap:.5rem}}
+@media(max-width:960px){.nav-links li:has(a[href$="#why"]),.nav-links li:has(a[href$="#benefits"]){display:none}}
 @media(max-width:768px){.nav-links{display:none}}
 
 /* HERO */
@@ -272,6 +275,7 @@ body.ar .cta-heading em{font-style:normal}
     <li><a href="/#why" data-i18n="navWhy">Why Me</a></li>
     <li><a href="/#benefits" data-i18n="navBenefits">Benefits</a></li>
     <li><a href="/schedule/" data-i18n="navCourses">Courses</a></li>
+    <li><a href="/shows/" data-i18n="navShows">Private Events &amp; Shows</a></li>
   </ul>
   <div class="nav-right">
     <button id="langToggle" class="lang-toggle" onclick="toggleLang()">🌐 العربية</button>
@@ -362,6 +366,7 @@ body.ar .cta-heading em{font-style:normal}
         <li><a href="/#why" data-i18n="navWhy">Why Me</a></li>
         <li><a href="/#benefits" data-i18n="navBenefits">Benefits</a></li>
         <li><a href="/schedule/" data-i18n="navCourses">Courses</a></li>
+        <li><a href="/shows/" data-i18n="navShows">Private Events &amp; Shows</a></li>
         <li data-until="2026-12-01"><a href="/schedule/october-november/" data-i18n="footerScheduleOct">October &amp; November Schedule</a></li>
         <li><a href="/schedule/december-january/" data-i18n="footerSchedule">December &amp; January Schedule</a></li>
       </ul>
@@ -382,6 +387,7 @@ body.ar .cta-heading em{font-style:normal}
 
 <script>
 const dict = {
+  navShows:{en:"Private Events &amp; Shows",ar:"الحفلات والمناسبات الخاصة"},
   navServices:{en:"Services",ar:"خدماتي"},
   navAbout:{en:"About",ar:"من أنا"},
   navWhy:{en:"Why Me",ar:"لماذا أنا"},
